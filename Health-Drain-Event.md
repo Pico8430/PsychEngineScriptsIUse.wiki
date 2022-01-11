@@ -6,12 +6,15 @@ Ah yes, health drain, that event when an opponent sings, drains the health of th
 
 # Event info
 1. HealthDrain.lua
+
 This file makes it so that the Event can run properly as expected. (Code needed)
 
 2. HealthDrain.txt
+
 This file contains the text that is going to appear when the event is selected on the Chart Editor.
 
 3. Values
+
 Values on here are very important for an event to work correctly.
 > Value 1 = How much health to drain when opponent sings (0.5 is recommended)
 
