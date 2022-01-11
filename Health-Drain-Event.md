@@ -21,7 +21,8 @@ Values on here are very important for an event to work correctly.
 > Value 2 = How much health to stop draining health (0.01 recommended)
 
 # Code
-`function onEvent(name, value1, value2)
+
+function onEvent(name, value1, value2)
 
 	function opponentNoteHit(id, noteData, noteType, isSustainNote)
 		if getProperty('health') > (value2 / 50) and getProperty('health') < (value1 / 50) then -- Health is from 0 to 2, so dividing the value by 50 allow to just turn it into percentage easly
@@ -31,4 +32,11 @@ Values on here are very important for an event to work correctly.
 		end
 		end
 	end
-end`
+end
+
+# Do not
+Change something on the code
+
+Put the value 2 on blank
+
+Overuse it (seriously)
